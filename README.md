@@ -13,8 +13,8 @@ Use StackBuilt for implementation guides and ROI-driven tool decisions.
 - Affiliate links and disclosures stay on stackbuilt.co.
 
 ## Snapshot
-- Tools: 62
-- Free tools: 45
+- Tools: 63
+- Free tools: 46
 - Founder-tested picks: 22
 - Last sync: 2026-02-27
 
@@ -22,8 +22,8 @@ Use StackBuilt for implementation guides and ROI-driven tool decisions.
 - [AI Video](#ai-video) (7)
 - [AI Writing](#ai-writing) (7)
 - [AI Image](#ai-image) (6)
+- [Productivity](#productivity) (5)
 - [AI Development](#ai-development) (4)
-- [Productivity](#productivity) (4)
 - [AI Assistant](#ai-assistant) (3)
 - [AI Audio](#ai-audio) (3)
 - [Automation Workflows](#automation-workflows) (3)
@@ -72,19 +72,20 @@ Use StackBuilt for implementation guides and ROI-driven tool decisions.
 - [Leonardo AI](https://leonardo.ai/) - AI image generation for game assets and art. Price: Free + $10/month.
 - [PhotoAI](https://photoai.com/) - Virtual photographer for generated photos. Price: $29/month.
 
-## AI Development
-
-- [Codeium](https://codeium.com/) - Free AI code completion and chat. Price: Free + $12/month.
-- [Cursor](https://cursor.sh/) - The AI-first code editor. Price: Free + $20/month.
-- [Bito AI](https://bito.ai/) - AI coding assistant for teams and CTOs. Price: Free + $15/month.
-- [Tabnine](https://tabnine.com/) - AI code completions with privacy and enterprise focus. Price: Free + $12/month.
-
 ## Productivity
 
 - [Notion](https://notion.so/) - Connected workspace for wiki, docs, and projects with AI. Price: Free + $10/month.
 - [Granola](https://granola.ai/) - AI notepad that enhances your meeting notes automatically. Price: Free + $14/month.
 - [Reclaim.ai](https://reclaim.ai/) - Smart calendar to optimize schedules and habits. Price: Free + $8/month.
 - [Wispr Flow](https://wisprflow.ai/) - AI voice dictation that types for you anywhere on your Mac. Price: Free + $15/month.
+- [Orkas](https://orkas.ai/) - Local-first desktop workspace that turns project goals into to-dos and coordinates agents to draft reports, presentations, sites and videos. Price: Free MIT desktop core; optional model use and hosted services may cost extra.
+
+## AI Development
+
+- [Codeium](https://codeium.com/) - Free AI code completion and chat. Price: Free + $12/month.
+- [Cursor](https://cursor.sh/) - The AI-first code editor. Price: Free + $20/month.
+- [Bito AI](https://bito.ai/) - AI coding assistant for teams and CTOs. Price: Free + $15/month.
+- [Tabnine](https://tabnine.com/) - AI code completions with privacy and enterprise focus. Price: Free + $12/month.
 
 ## AI Assistant
 

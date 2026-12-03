@@ -1,8 +1,8 @@
 {
   "generatedBy": "scripts/export-github-ai-list.mjs",
   "generatedAt": "2026-02-27",
-  "total": 62,
-  "freeTools": 45,
+  "total": 63,
+  "freeTools": 46,
   "founderTools": 22,
   "entries": [
     {
@@ -928,6 +928,21 @@
       ],
       "priceText": "Free + $9/month",
       "githubUrl": "https://rytr.me/"
+    },
+    {
+      "id": "orkas",
+      "name": "Orkas",
+      "oneLiner": "Local-first desktop workspace that turns project goals into to-dos and coordinates agents to draft reports, presentations, sites and videos",
+      "category": "productivity",
+      "categoryLabel": "Productivity",
+      "founderUses": false,
+      "useCases": [
+        "productivity",
+        "content-creation",
+        "workflows-ops"
+      ],
+      "priceText": "Free MIT desktop core; optional model use and hosted services may cost extra",
+      "githubUrl": "https://orkas.ai/"
     }
   ]
 }
