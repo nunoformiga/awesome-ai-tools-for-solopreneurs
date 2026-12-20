@@ -83,6 +83,7 @@ Use StackBuilt for implementation guides and ROI-driven tool decisions.
 
 - [Notion](https://notion.so/) - Connected workspace for wiki, docs, and projects with AI. Price: Free + $10/month.
 - [Granola](https://granola.ai/) - AI notepad that enhances your meeting notes automatically. Price: Free + $14/month.
+- [ReMynd](https://remyndai.com/) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support. Price: Free plan available.
 - [Reclaim.ai](https://reclaim.ai/) - Smart calendar to optimize schedules and habits. Price: Free + $8/month.
 - [Wispr Flow](https://wisprflow.ai/) - AI voice dictation that types for you anywhere on your Mac. Price: Free + $15/month.
 
