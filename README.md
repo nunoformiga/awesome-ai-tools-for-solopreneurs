@@ -149,7 +149,7 @@ Use StackBuilt for implementation guides and ROI-driven tool decisions.
 ## Social Media
 
 - [Buffer](https://join.buffer.com/) - Social media scheduling and analytics for creators and teams. Price: Free + $20/month.
-- [Sofia](https://www.sofia-post.com/en) - Turn a product photo sent via WhatsApp into a caption and schedule the approved post. Price: Free + €9/month per location (Lite).
+- [Sofia](https://www.sofia-post.com/en) - Turn a product photo sent via WhatsApp into a caption and schedule the approved post. Price: Free (4 posts per network per month) + €9/month per location (Lite).
 
 ## App Builder
 
