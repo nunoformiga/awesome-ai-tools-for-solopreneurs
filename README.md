@@ -13,8 +13,8 @@ Use StackBuilt for implementation guides and ROI-driven tool decisions.
 - Affiliate links and disclosures stay on stackbuilt.co.
 
 ## Snapshot
-- Tools: 62
-- Free tools: 45
+- Tools: 63
+- Free tools: 46
 - Founder-tested picks: 22
 - Last sync: 2026-02-27
 
@@ -35,13 +35,13 @@ Use StackBuilt for implementation guides and ROI-driven tool decisions.
 - [ML Platform](#ml-platform) (2)
 - [RPA](#rpa) (2)
 - [SEO](#seo) (2)
+- [Social Media](#social-media) (2)
 - [App Builder](#app-builder) (1)
 - [Compliance](#compliance) (1)
 - [CRM](#crm) (1)
 - [Customer Support](#customer-support) (1)
 - [Internal Tools](#internal-tools) (1)
 - [ML Data Labeling](#ml-data-labeling) (1)
-- [Social Media](#social-media) (1)
 
 ## AI Video
 
@@ -146,6 +146,11 @@ Use StackBuilt for implementation guides and ROI-driven tool decisions.
 - [Semrush](https://semrush.com/) - Comprehensive SEO, PPC, and social media marketing suite. Price: $129/month.
 - [Surfer SEO](https://surferseo.com/) - AI analysis of top-ranking content for optimization. Price: $89/month.
 
+## Social Media
+
+- [Buffer](https://join.buffer.com/) - Social media scheduling and analytics for creators and teams. Price: Free + $20/month.
+- [Sofia](https://www.sofia-post.com/en) - Turn a product photo sent via WhatsApp into a caption and schedule the approved post. Price: Free (4 posts per network per month) + €9/month per location (Lite).
+
 ## App Builder
 
 - [Anything](https://anything.link/) - AI app builder for sites, internal tools, and lightweight products from prompts. Price: Free + $20/month.
@@ -169,10 +174,6 @@ Use StackBuilt for implementation guides and ROI-driven tool decisions.
 ## ML Data Labeling
 
 - [Labelbox](https://labelbox.com/) - Data labeling platform for ML training. Price: Free.
-
-## Social Media
-
-- [Buffer](https://join.buffer.com/) - Social media scheduling and analytics for creators and teams. Price: Free + $20/month.
 
 ## Contributing
 - Read [CONTRIBUTING.md](CONTRIBUTING.md).
