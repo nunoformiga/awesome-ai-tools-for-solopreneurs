@@ -13,13 +13,13 @@ Use StackBuilt for implementation guides and ROI-driven tool decisions.
 - Affiliate links and disclosures stay on stackbuilt.co.
 
 ## Snapshot
-- Tools: 62
+- Tools: 63
 - Free tools: 45
 - Founder-tested picks: 22
 - Last sync: 2026-02-27
 
 ## Contents
-- [AI Video](#ai-video) (7)
+- [AI Video](#ai-video) (8)
 - [AI Writing](#ai-writing) (7)
 - [AI Image](#ai-image) (6)
 - [AI Development](#ai-development) (4)
@@ -52,6 +52,7 @@ Use StackBuilt for implementation guides and ROI-driven tool decisions.
 - [InVideo](https://invideo.io/) - Robust video editor with AI capabilities. Price: Free + $15/month.
 - [Synthesia](https://www.synthesia.io/) - AI video generator with lifelike avatars. Price: $18/month.
 - [DeepBrain](https://deepbrain.io/) - Conversational AI kiosks and interactive video. Price: $30/month.
+- [GenPlenty](https://genplenty.com/) - Turn an existing product photo into a short video for a store listing. Price: $16/month for Lite billed monthly.
 
 ## AI Writing
 
