@@ -1,7 +1,7 @@
 {
   "generatedBy": "scripts/export-github-ai-list.mjs",
   "generatedAt": "2026-02-27",
-  "total": 62,
+  "total": 63,
   "freeTools": 45,
   "founderTools": 22,
   "entries": [
@@ -928,6 +928,19 @@
       ],
       "priceText": "Free + $9/month",
       "githubUrl": "https://rytr.me/"
+    },
+    {
+      "id": "genplenty",
+      "name": "GenPlenty",
+      "oneLiner": "Turn an existing product photo into a short video for a store listing",
+      "category": "ai-video",
+      "categoryLabel": "AI Video",
+      "founderUses": false,
+      "useCases": [
+        "content-creation"
+      ],
+      "priceText": "$16/month for Lite billed monthly",
+      "githubUrl": "https://genplenty.com/"
     }
   ]
 }
